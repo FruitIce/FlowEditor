@@ -1,6 +1,7 @@
 ﻿#ifdef _WIN32
 
 #define _CRT_SECURE_NO_WARNINGS
+
 #include <iostream>
 #include <Windows.h>
 #include <windowsx.h>
@@ -53,6 +54,7 @@ HMENU MenuEdit;
 HMENU MenuColor;
 HMENU MenuFormat;
 HMENU MenuAbout;
+
 static RECT rc;
 static HDC hDC;
 
@@ -206,26 +208,7 @@ void FileSaveAs(HWND hwnd)
 }
 
 
-//void Wnd_OnCreateRichEdit(HWND hwnd)
-//{
-//	RECT rc;
-//
-//	GetClientRect(hwnd, &rc);
-//
-//	hEdit = CreateWindowEx(
-//		0L,
-//		RICHEDIT_CLASS,
-//		"",
-//		WS_VISIBLE | WS_CHILD | WS_BORDER | WS_HSCROLL | WS_VSCROLL | ES_NOHIDESEL | ES_AUTOVSCROLL | ES_MULTILINE | ES_SAVESEL | ES_SUNKEN,
-//		0, 0,
-//		rc.right - rc.left, rc.bottom - rc.top,
-//		hwnd,
-//		nullptr,
-//		GetHinstance,
-//		nullptr
-//	);
-//
-//}
+
 
 void Wnd_OnCreateMenu(HWND hwnd)
 {
@@ -371,8 +354,6 @@ int CALLBACK wWinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PWSTR lpCmdL
 			}
 			case WM_DESTROY:
 			{
-				//Wnd_OnDestroy();
-
 				if(hEdit)
 					DestroyWindow(hEdit);
 

@@ -24,6 +24,7 @@
     <ProjectGuid>{9ad27b21-6e74-4779-b1a2-3b7834b78d9e}</ProjectGuid>
     <RootNamespace>FileBob</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>FlowEditor</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
