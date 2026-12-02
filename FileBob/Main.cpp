@@ -1,4 +1,4 @@
-#ifdef _WIN32
+п»ї#ifdef _WIN32
 
 #define _CRT_SECURE_NO_WARNINGS
 #include <iostream>
@@ -237,48 +237,48 @@ void Wnd_OnCreateMenu(HWND hwnd)
 	MenuAbout = CreateMenu();
 
 
-	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(hFile), "&Файл");
+	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(hFile), "&Р¤Р°Р№Р»");
 
-	AppendMenu(hFile, MF_STRING, ID_FILE_NEW, "&Новый Файл");
-	AppendMenu(hFile, MF_STRING, ID_FILE_SAVE_AS, "&Сохранить как");
-	AppendMenu(hFile, MF_STRING, ID_FILE_OPEN, "&Открыть");
+	AppendMenu(hFile, MF_STRING, ID_FILE_NEW, "&РќРѕРІС‹Р№ Р¤Р°Р№Р»");
+	AppendMenu(hFile, MF_STRING, ID_FILE_SAVE_AS, "&РЎРѕС…СЂР°РЅРёС‚СЊ РєР°Рє");
+	AppendMenu(hFile, MF_STRING, ID_FILE_OPEN, "&РћС‚РєСЂС‹С‚СЊ");
 	
 	AppendMenu(hFile, MF_SEPARATOR, NULL, NULL);
-	AppendMenu(hFile, MF_STRING, ID_FILE_EXIT, "&Выход");
+	AppendMenu(hFile, MF_STRING, ID_FILE_EXIT, "&Р’С‹С…РѕРґ");
 
 
-	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(MenuEdit), "&Редактор");
+	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(MenuEdit), "&Р РµРґР°РєС‚РѕСЂ");
 
-	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_UNDO, "&Отменить");
-	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_CUT, "&Отрезать");
-	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_COPY, "&Скопировать");
-	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_PASTE, "&Вставить");
-	AppendMenu(MenuEdit, MF_POPUP | MF_STRING, reinterpret_cast<UINT_PTR>(MenuColor), "Цвета");
+	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_UNDO, "&РћС‚РјРµРЅРёС‚СЊ");
+	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_CUT, "&РћС‚СЂРµР·Р°С‚СЊ");
+	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_COPY, "&РЎРєРѕРїРёСЂРѕРІР°С‚СЊ");
+	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_PASTE, "&Р’СЃС‚Р°РІРёС‚СЊ");
+	AppendMenu(MenuEdit, MF_POPUP | MF_STRING, reinterpret_cast<UINT_PTR>(MenuColor), "Р¦РІРµС‚Р°");
 	AppendMenu(MenuEdit, MF_SEPARATOR, NULL, NULL);
-	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_SELECTALL, "&Выбрать все");
-	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_DELETE, "&Удалить выбранное");
+	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_SELECTALL, "&Р’С‹Р±СЂР°С‚СЊ РІСЃРµ");
+	AppendMenu(MenuEdit, MF_STRING, ID_EDIT_DELETE, "&РЈРґР°Р»РёС‚СЊ РІС‹Р±СЂР°РЅРЅРѕРµ");
 
-	AppendMenu(MenuColor, MF_STRING, ID_COLOR_BLACK, "Черный");
-	AppendMenu(MenuColor, MF_STRING, ID_COLOR_RED, "Красный");
-	AppendMenu(MenuColor, MF_STRING, ID_COLOR_GREEN, "Зеленый");
-	AppendMenu(MenuColor, MF_STRING, ID_COLOR_BLUE, "Синий");
-	AppendMenu(MenuColor, MF_STRING, ID_COLOR_YELLOW, "Желтый");
-	AppendMenu(MenuColor, MF_STRING, ID_COLOR_WHITE, "Белый");
+	AppendMenu(MenuColor, MF_STRING, ID_COLOR_BLACK, "Р§РµСЂРЅС‹Р№");
+	AppendMenu(MenuColor, MF_STRING, ID_COLOR_RED, "РљСЂР°СЃРЅС‹Р№");
+	AppendMenu(MenuColor, MF_STRING, ID_COLOR_GREEN, "Р—РµР»РµРЅС‹Р№");
+	AppendMenu(MenuColor, MF_STRING, ID_COLOR_BLUE, "РЎРёРЅРёР№");
+	AppendMenu(MenuColor, MF_STRING, ID_COLOR_YELLOW, "Р–РµР»С‚С‹Р№");
+	AppendMenu(MenuColor, MF_STRING, ID_COLOR_WHITE, "Р‘РµР»С‹Р№");
 	
-	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(MenuFormat), "&Формат");
+	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(MenuFormat), "&Р¤РѕСЂРјР°С‚");
 
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_BOLD, "&Жирный");
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_ITALIC, "&Курсивный");
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_UNDERLINE, "&Подчеркивание");
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_FONT, "&Шрифт/Размер");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_BOLD, "&Р–РёСЂРЅС‹Р№");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_ITALIC, "&РљСѓСЂСЃРёРІРЅС‹Р№");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_UNDERLINE, "&РџРѕРґС‡РµСЂРєРёРІР°РЅРёРµ");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_FONT, "&РЁСЂРёС„С‚/Р Р°Р·РјРµСЂ");
 	AppendMenu(MenuFormat, MF_SEPARATOR, NULL, NULL);
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_PARAG_LEFT, "&Левая");
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_PARAG_RIGHT, "&Правая");
-	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_PARAG_CENTER, "&Середина");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_PARAG_LEFT, "&Р›РµРІР°СЏ");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_PARAG_RIGHT, "&РџСЂР°РІР°СЏ");
+	AppendMenu(MenuFormat, MF_STRING, ID_FORMAT_PARAG_CENTER, "&РЎРµСЂРµРґРёРЅР°");
 
-	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(MenuAbout), "&Помощь");
+	AppendMenu(hMenu, MF_POPUP, reinterpret_cast<UINT_PTR>(MenuAbout), "&РџРѕРјРѕС‰СЊ");
 	
-	AppendMenu(MenuAbout, MF_STRING, ID_HELP_ABOUT, "&Об Программе");
+	AppendMenu(MenuAbout, MF_STRING, ID_HELP_ABOUT, "&РћР± РџСЂРѕРіСЂР°РјРјРµ");
 
 	SetMenu(hwnd, hMenu);
 }
@@ -384,7 +384,7 @@ int CALLBACK wWinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PWSTR lpCmdL
 				//PostQuitMessage(0);
 				std::string Question = "?";
 				std::string mFile;
-				std::string strSave = u8"Сохранить изменения в файле " + mFile + Question;
+				std::string strSave = u8"РЎРѕС…СЂР°РЅРёС‚СЊ РёР·РјРµРЅРµРЅРёСЏ РІ С„Р°Р№Р»Рµ " + mFile + Question;
 				int choice;
 				choice = MessageBox(hwnd, (LPCSTR)&strSave, "RFT App", MB_YESNOCANCEL | MB_ICONQUESTION);
 
@@ -728,7 +728,7 @@ int CALLBACK wWinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, PWSTR lpCmdL
 					case ID_HELP_ABOUT:
 					{
 						MessageBox(hwnd, "Rich Files Text ver 0.1.\n"
-										 "Copyright © Fr0w 2026, All Rights Reserved. \n",
+										 "Copyright В© Fr0w 2026, All Rights Reserved. \n",
 								   szAppTitle, MB_OK | MB_ICONINFORMATION);
 						break;
 					}
